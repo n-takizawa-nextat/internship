@@ -1,0 +1,123 @@
+/*
+ * 全体をスタイリングするCSSのセクション
+ */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    color: #333333;
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contain {
+    width: 100%;
+    max-width: 800px;
+    padding: 2.5rem;
+    margin: 1rem;
+    background-color: #ffffff;
+    border-radius: 1rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 700;
+    color: #ff5722;
+    margin-bottom: 2rem;
+}
+
+.profile-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    background-color: #fffaf0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* プロフィール画像のスタイル */
+.profile-image {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #ff9800;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    margin-bottom: 1rem;
+}
+
+/* 画像にマウスカーソルを乗せたときのアニメーション */
+.profile-image:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #e65100;
+    border-left: 5px solid #ff9800;
+    padding-left: 1rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: left;
+    line-height: 2;
+}
+
+li {
+    border-bottom: 1px solid #eeeeee;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #757575;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #eeeeee;
+}
+
+.cta-button {
+    background-color: #ff9800;
+    color: #ffffff;
+    border: none;
+    padding: 0.7em 1.5rem;
+    border-radius: 2rem;
+    /* 角丸を大きくする */
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.cta-button:hover {
+    background-color: #e65100;
+    transform: translateY(-2px);
+}
+
+/*
+ * ▼▼▼ CSS課題 ▼▼▼
+ */
+
+/* 課題 1: h1の文字色を変更する */
+/* `h1` セレクタを見つけて、`color` の値をあなたの好きな色に変更してみましょう。*/
+
+/* 課題 2: フッターにホバーエフェクトを追加する */
+/* `footer` セレクタに、ホバー時に背景色が変わるスタイルを追加してみましょう。*/
+/* 例: .footer:hover { background-color: #e0e0e0; } */
