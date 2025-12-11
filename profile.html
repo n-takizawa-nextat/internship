@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自己紹介ページ</title>
+    <style>
+        /*
+         * 全体をスタイリングするCSSのセクション
+         */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333333;
+            line-height: 1.6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 800px;
+            padding: 2.5rem;
+            margin: 1rem;
+            background-color: #ffffff;
+            border-radius: 1rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 3rem;
+            font-weight: 700;
+            color: #ff5722;
+            margin-bottom: 2rem;
+        }
+
+        .profile-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            border-radius: 1rem;
+            background-color: #fffaf0;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        /* プロフィール画像のスタイル */
+        .profile-image {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #ff9800;
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            margin-bottom: 1rem;
+        }
+
+        /* 画像にマウスカーソルを乗せたときのアニメーション */
+        .profile-image:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: #e65100;
+            border-left: 5px solid #ff9800;
+            padding-left: 1rem;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            text-align: left;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+            text-align: left;
+            line-height: 2;
+        }
+
+        li {
+            border-bottom: 1px solid #eeeeee;
+            padding-bottom: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #757575;
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #eeeeee;
+        }
+
+        .cta-button {
+            background-color: #ff9800;
+            color: #ffffff;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 2rem;
+            /* 角丸を大きくする */
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            margin-top: 1rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .cta-button:hover {
+            background-color: #e65100;
+            transform: translateY(-2px);
+        }
+
+        /*
+         * ▼▼▼ CSS課題 ▼▼▼
+         */
+
+        /* 課題 1: h1の文字色を変更する */
+        /* `h1` セレクタを見つけて、`color` の値をあなたの好きな色に変更してみましょう。*/
+
+        /* 課題 2: フッターにホバーエフェクトを追加する */
+        /* `footer` セレクタに、ホバー時に背景色が変わるスタイルを追加してみましょう。*/
+        /* 例: .footer:hover { background-color: #e0e0e0; } */
+    </style>
+</head>
+
+<body>
+
+    <!--
+        [TODO]
+        以下のセクションの情報を、ご自身の情報に書き換えてください。
+        HTMLの各タグの役割を、コメントを読みながら理解してみましょう！
+    -->
+
+    <!-- 全体のコンテンツを囲むコンテナ -->
+    <div class="container">
+
+        <!-- ヘッダー部分 -->
+        <h1>自己紹介</h1>
+
+        <!-- プロフィールセクション -->
+        <section class="profile-section">
+            <!-- プロフィール画像を表示します -->
+            <img src="https://placehold.co/180x180/ff9800/ffffff?text=Your+Photo" alt="あなたの写真" class="profile-image">
+
+            <div>
+                <!-- 氏名と所属 -->
+                <p><strong>氏名：</strong> [TODO] ここにあなたの氏名を入力</p>
+                <p><strong>所属：</strong> [TODO] ここにあなたの所属（大学、学部など）を入力</p>
+            </div>
+        </section>
+
+        <!-- 基本情報セクション -->
+        <section>
+            <h2>基本情報</h2>
+            <ul id="basic-info-list">
+                <li><strong>誕生日：</strong> [TODO] ここにあなたの誕生日を入力</li>
+                <li><strong>趣味：</strong> [TODO] ここにあなたの趣味を入力</li>
+                <li><strong>得意なこと：</strong> [TODO] ここにあなたの得意なことを入力</li>
+                <!-- 
+                 * ▼▼▼ HTML課題 ▼▼▼
+                 * 課題 1: 新しい項目を追加する 
+                 * 以下の `<li>` タグの例を参考に、新しい項目（例: 好きな食べ物、行ってみたい場所など）を追加してみましょう。
+                -->
+            </ul>
+        </section>
+
+        <!-- 自己PRセクション -->
+        <section>
+            <h2>自己PR</h2>
+            <!-- 自己PRを表示するための<p>タグにIDを付けます -->
+            <p id="pr-text">
+                [TODO]
+                こんにちは！このページは、インターン期間中に学習したことを活かして作成しました。
+                HTMLやCSSを学び始めたばかりですが、
+                新しい技術を学ぶことが好きなので、この期間でたくさん成長したいと考えています。
+                どうぞよろしくお願いいたします！
+            </p>
+            <!-- ボタンをクリックすると自己PRの内容が切り替わります -->
+            <button id="pr-button" class="cta-button">別の自己PRを表示</button>
+        </section>
+
+        <!-- 
+         * ▼▼▼ HTML課題 ▼▼▼
+         * 課題 2: 新しいセクションを追加する
+         * 上の `<section>` タグを参考に、新しいセクション（例: 「将来の目標」や「連絡先」）を作成してみましょう。
+        -->
+
+        <!-- フッター部分 -->
+        <footer class="footer">
+            <!-- 著作権情報を表示 -->
+            <p>&copy; [TODO] あなたの氏名</p>
+        </footer>
+
+    </div>
+
+    <script>
+        //
+        // JavaScriptのセクション
+        // 以下のコードでボタンのクリックイベントを処理します。
+        //
+
+        // HTMLから要素を取得します
+        const prButton = document.getElementById('pr-button');
+        const prText = document.getElementById('pr-text');
+
+        // 自己PRのテキストを配列で管理します
+        const prStatements = [
+            `[TODO]
+            こんにちは！このページは、インターン期間中に学習したことを活かして作成しました。
+            HTMLやCSSを学び始めたばかりですが、
+            新しい技術を学ぶことが好きなので、この期間でたくさん成長したいと考えています。
+            どうぞよろしくお願いいたします！`,
+            `[TODO]
+            私は論理的な思考が得意で、問題解決に向けて粘り強く取り組むことができます。
+            御社のインターンシップを通じて、より実践的なスキルを身につけ、チームに貢献したいと考えています。`
+        ];
+
+        let currentPrIndex = 0;
+
+        // ボタンがクリックされたときの処理を定義します
+        prButton.addEventListener('click', () => {
+            // 現在のインデックスを更新します
+            currentPrIndex = (currentPrIndex + 1) % prStatements.length;
+
+            // 自己PRのテキストを新しいものに更新します
+            prText.innerText = prStatements[currentPrIndex];
+        });
+
+        /*
+         * ▼▼▼ JavaScript課題 ▼▼▼
+         */
+
+        // 課題 1: 新しいボタンとテキストを追加する
+        // 1. まず、HTMLに新しいボタンを配置しましょう（例: <button id="new-button">クリックしてね</button>）。
+        // 2. 次に、以下のコードを参考に、そのボタンがクリックされたときに「新しいメッセージです！」と表示する機能を追加してみましょう。
+
+        // const newButton = document.getElementById('new-button');
+        // newButton.addEventListener('click', () => {
+        //     alert('新しいメッセージです！');
+        // });
+
+    </script>
+
+</body>
+
+</html>
